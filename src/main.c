@@ -118,7 +118,9 @@ void Do_render(){
 
     SDL_RenderPresent(renderer);
 }
-
+void Do_setdown(){
+    setdown(renderer, font, fmodSystem);
+}
  
 int main(){
     game_is_running = initialize_window();
@@ -131,7 +133,9 @@ int main(){
         Do_update();
         Do_render();
     }
-    
+
+    Do_setdown();
+
     destroy_window();
     return 0;
 }
